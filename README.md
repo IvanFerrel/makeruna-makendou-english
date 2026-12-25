@@ -99,7 +99,7 @@ scene after them.
 * Made with the help of **AI** (Claude, by Anthropic): translation, changes to the program and tools. No Japanese speaker
   has checked the translation, so there may be mistakes. If you find one, please open an [issue](../../issues) with a
   screenshot.
-* The test versions were played from start to finish on EASY, NORMAL and HARD.
+* Played from start to finish on EASY, NORMAL, HARD and MANIAC.
 
 ## Credits
 
