@@ -38,6 +38,16 @@ WHAT IS NEW
   Sound Composer
 
 
+THE ROUND 2 TITLE
+-----------------
+"Super Enka! Do You SEA Japan!?" is not a typo, it is a pun.
+Enka is a kind of sentimental Japanese song about lost love, the sea and
+the cold, and the boss of this round is an enka singer. The Japanese title
+asks "Is this Japan?" with words that also sound like "Sea of Japan", the
+snowy coast where the round takes place. SEA instead of "see" keeps the
+joke.
+
+
 CHEATS PAGE
 -----------
 On the title screen: CONFIGURATION > CHEATS.
