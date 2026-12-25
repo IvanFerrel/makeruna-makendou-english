@@ -66,12 +66,12 @@ Download the zip from [Releases](../../releases) or take the files from the `pat
 | Before (Japanese) | 1,048,576 | BB95BC9F | 3622f0addec34c601c18d9e65c422995 | ea0d895a6830df5195f489bfda0727c44ffc2c2c |
 | After (English) | 2,097,152 | D8A63305 | 28e694e8a82cc604c686a07e6a8aa116 | 65a79c7b2323f5c538fb5c4f5adeef1620f7ff3e |
 
-The zip has a README with the instructions and a text with all the cheats and secrets.
+The zip has a help file with all the secrets.
 
 ## Secrets
 
 The original game's own button codes still work: round select, MANIAC and four pause codes. They are listed in
-[the cheats and secrets text](patches/Makeruna%20Makendou%20-%20cheats%20and%20secrets.txt).
+[the help file](patches/Readme%20-%20secrets%20and%20help.txt).
 
 <details>
 <summary>How the endings work (spoilers)</summary>
