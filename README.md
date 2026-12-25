@@ -77,14 +77,20 @@ The original game's own button codes still work: round select, MANIAC and four p
 
 The ending depends on the clock in the game when you finish round 7:
 
-- Before 8:45: the best ending.
-- 8:45 to 9:00: one of 2 texts.
-- After 9:00: one of 4 texts.
+- Before 8:45: she gets to school on time. The best ending.
+- 8:45 to 9:00: she slides in at the last second (2 different texts).
+- After 9:00: the gate closes on her (4 different texts).
 
 NORMAL, HARD and MANIAC also show a parade of all the enemies before the credits and, if you make it by 9:00, one more
 scene after them.
 
 </details>
+
+## About the ROUND 2 title
+
+"Super Enka! Do You SEA Japan!?" is not a typo, it is a pun. *Enka* is a kind of sentimental Japanese song about lost love,
+the sea and the cold, and the boss of this round is an enka singer. The Japanese title asks "Is this Japan?" with words
+that also sound like "Sea of Japan", the snowy coast where the round takes place. SEA instead of "see" keeps the joke.
 
 ## Known issues
 
