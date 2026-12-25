@@ -66,7 +66,7 @@ Download the zip from [Releases](../../releases) or take the files from the `pat
 | Before (Japanese) | 1,048,576 | BB95BC9F | 3622f0addec34c601c18d9e65c422995 | ea0d895a6830df5195f489bfda0727c44ffc2c2c |
 | After (English) | 2,097,152 | D8A63305 | 28e694e8a82cc604c686a07e6a8aa116 | 65a79c7b2323f5c538fb5c4f5adeef1620f7ff3e |
 
-The zip has a help file with all the secrets, in English and in Spanish.
+The zip has a help file with all the secrets.
 
 ## Secrets
 

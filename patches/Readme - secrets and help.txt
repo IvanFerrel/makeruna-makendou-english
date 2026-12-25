@@ -14,8 +14,26 @@ HOW TO APPLY THE PATCH
 3. Pick the .bps file, then the Japanese ROM, and save.
 4. Open the new file in your emulator or flash cart.
 
-To check your ROM, its SHA-1 is:
-ea0d895a6830df5195f489bfda0727c44ffc2c2c
+Always patch the original Japanese ROM, not one already patched, and start
+the game from power on: old save states do not work with this patch.
+
+
+ROM INFORMATION
+---------------
+Original ROM (No-Intro): Makeruna! Makendou (Japan).sfc
+  Size    1,048,576 bytes
+  CRC32   BB95BC9F
+  MD5     3622f0addec34c601c18d9e65c422995
+  SHA-1   ea0d895a6830df5195f489bfda0727c44ffc2c2c
+
+Patched ROM (version 1.0.2)
+  Size    2,097,152 bytes
+  CRC32   D8A63305
+  MD5     28e694e8a82cc604c686a07e6a8aa116
+  SHA-1   65a79c7b2323f5c538fb5c4f5adeef1620f7ff3e
+
+Patch format: BPS
+Game: Datam Polystar, 1993, Super Famicom
 
 
 WHAT IS TRANSLATED
@@ -92,3 +110,25 @@ Pause codes
     Right + L + R           run faster
     Select                  Select changes your power
   Only one works at a time, and it is cleared on the next round.
+
+
+VERSIONS
+--------
+1.0.2  Title logo with the flame, the eyes and the bamboo sword of the
+       original
+1.0.1  First public version
+
+
+CREDITS
+-------
+Ivan Ferrel: idea, direction and playtesting.
+Made with the help of AI (Claude, by Anthropic): translation, hacking and
+tools. No Japanese speaker has checked the translation.
+Played from start to finish on EASY, NORMAL, HARD and MANIAC in an
+emulator. Not tested on a real console.
+
+https://github.com/IvanFerrel/makeruna-makendou-english
+
+Unofficial, free, non-commercial fan patch, not affiliated with Datam
+Polystar. The game is not included: you need your own copy. Please don't
+sell this patch and don't share patched ROMs.
