@@ -1,5 +1,5 @@
 ﻿MAKERUNA! MAKENDOU (Super Nintendo)
-English translation, version 1.0.1
+English translation, version 1.0.2
 
 The Japanese version in English, with its original art, voices and story.
 This is not "Kendo Rage", the US version.

@@ -14,6 +14,7 @@ from the Japanese script. The original art, voices and story stay: this is not *
 
 - The story, the scenes between rounds, every ending and the speech balloons are in English.
 - The title logo, round titles, SPIRIT, LIFE, BOSS and the IPPON! sign were drawn again in English.
+  The logo keeps the flame, the angry eyes and the bamboo sword of the original.
 - **Small English subtitles for the Japanese voices**, drawn by the game itself, in the sound test too.
 - Signs in the scenery are in English: BUS, DEAD END, the station, the noodle shop...
 
@@ -56,14 +57,14 @@ Small extras that the original game does not have:
 Download the zip from [Releases](../../releases) or take the files from the `patches` folder. No game is provided.
 
 1. You need `Makeruna! Makendou (Japan).sfc` (No-Intro, no copier header).
-2. Apply `Makeruna Makendou (English) v1.0.1.bps` with Floating IPS (flips), beat or Rom Patcher JS. Always patch the
+2. Apply `Makeruna Makendou (English) v1.0.2.bps` with Floating IPS (flips), beat or Rom Patcher JS. Always patch the
    original Japanese ROM, not one already patched.
 3. Use an accurate emulator, such as Mesen or bsnes.
 
 | ROM | Size | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|---|
 | Before (Japanese) | 1,048,576 | BB95BC9F | 3622f0addec34c601c18d9e65c422995 | ea0d895a6830df5195f489bfda0727c44ffc2c2c |
-| After (English) | 2,097,152 | B6192709 | ad06b305df7f3014725e9d8d0e61a56f | 2a819e368e49ba34d21e52083a76e663152bf490 |
+| After (English) | 2,097,152 | D8A63305 | 28e694e8a82cc604c686a07e6a8aa116 | 65a79c7b2323f5c538fb5c4f5adeef1620f7ff3e |
 
 The zip has a help file with all the secrets, in English and in Spanish.
 
